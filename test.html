@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Test</title>
+  <link rel="stylesheet" href="test.css">
+  </head>
+  <body>
+  <h1>Тест на тип особистості: хто ти з картеля</h1>
+   <form id="personalityQuiz">
+        <div class="question">
+		<h3>1. Найцінніший ресурс для організації?</h3>
+		<label><input type="radio" name="q1" value="A"> А) Люди, які бездоганно виконують накази.</label>
+            <label><input type="radio" name="q1" value="B"> Б) Інформація про всіх і все.</label>
+	    </div>
+		
+		<div class="question">
+		<h3>2. До тебе звертаються по пораду..</h3>
+		<label><input type="radio" name="q2" value="A"> А) Таке трапляється часто.</label>
+            <label><input type="radio" name="q2" value="B"> Б) Переважно тоді, коли потрібна конкретна допомога</label>
+	    </div>
+		
+		<div class="question">
+		<h3>3. Хто викликає більше поваги?</h3>
+		<label><input type="radio" name="q3" value="A"> А) Людина, чиє слово вирішує все.</label>
+            <label><input type="radio" name="q3" value="B"> Б) Людина, яка ніколи не підводить.</label>
+	    </div>
+		
+		<div class="question">
+		<h3>4. У складній ситуації ти більше покладаєшся на:</h3>
+		<label><input type="radio" name="q4" value="A"> А) Власну оцінку ситуації.</label>
+            <label><input type="radio" name="q4" value="B"> Б) Перевірений план.</label>
+	    </div>
+		
+		<div class="question">
+		<h3>5. Ти отримуєш нову територію під контроль.</h3>
+		<label><input type="radio" name="q5" value="A"> А) Думаю, як організувати роботу людей.</label>
+            <label><input type="radio" name="q5" value="B"> Б) Думаю яке завдання треба виконувати насамперед</label>
+	    </div>
+		
+		<button type="button" onclick="finishQuiz()">Завершити тест</button>
+		
+		<script>
+		function finishQuiz() {
+		const totalQuestions = 5;
+		let counts = {
+		A: 0,
+		B: 0
+		};
+		for (let i = 1; i <= totalQuestions; i++) {
+                const selected = document.querySelector(`input[name="q${i}"]:checked`);
+                
+                if (!selected) {
+                    alert("Будь ласка, дайте відповідь на всі питання!");
+                    return;
+                }
+
+                counts[selected.value]++;
+            }
+		if (counts.A >= counts.B) {
+		window.location.href = "boss.html";
+		} else {
+		window.location.href = "enforcer.html"
+		}
+		}
+		</script>
+  </body>
+  </html>

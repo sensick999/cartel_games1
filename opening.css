@@ -1,0 +1,84 @@
+html {
+    background-image: url("cards.png");
+    background-size: 500px;
+
+    animation: cardsFall 15s linear infinite;
+}
+@keyframes cardsFall {
+    from {
+        background-position: 0 0;
+    }
+
+    to {
+        background-position: 0 1000px;
+    }
+}
+body {
+    background: rgba(20, 20, 20, 0.9);
+
+    color: white;
+    font-family: Georgia;
+    text-align: center;
+
+    margin: 0;
+    min-height: 100vh;
+    box-sizing: border-box;
+
+    border: 10px dotted #ffdf59;
+    border-radius: 10px;
+
+    box-shadow: inset 0 0 20px red;
+}
+
+/* Заголовок */
+h1 {
+    color: #b00000;
+    font-size: 65px;
+
+    text-shadow: 3px 3px 4px black;
+
+    margin-top: 0;
+    padding-top: 200px;
+}
+
+/* Посилання */
+a {
+    text-decoration: none;
+}
+
+/* Кнопка */
+button {
+    background-color: #999999;
+    color: white;
+
+    font-size: 35px;
+    font-weight: bold;
+
+    padding: 15px 65px;
+    margin-top: 150px;
+    margin-bottom: 100px;
+
+    border: 4px solid #444444;
+    border-radius: 40px;
+
+    text-shadow: 2px 2px 2px black;
+    box-shadow: 0 5px 10px black;
+
+    cursor: pointer;
+}
+button:hover {
+    background-color: #b00000;
+}
+.logo {
+    width: 150px;
+    height: 150px;
+
+    border-radius: 50%;
+
+    position: absolute;
+    top: 60px;
+    right: 60px;
+
+    border: 3px solid #b00000;
+    box-shadow: 0 0 15px red;
+}
